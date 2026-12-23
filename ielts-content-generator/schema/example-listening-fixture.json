@@ -1,0 +1,586 @@
+{
+  "id": "test-pkg-99",
+  "testNumber": 99,
+  "title": "Restoring Coastal Wetlands",
+  "track": "academic",
+  "targetBandTier": "Band 6.5 – 8.0",
+  "provenance": {
+    "sourceName": "Format example passage",
+    "sourceUrl": "n/a",
+    "license": "Original (AI-written)",
+    "author": "Meridian Band format fixture",
+    "retrievalDate": "2026-12-01",
+    "attributionStatement": "Practice material modeled on IELTS descriptors (not an official Cambridge, British Council, or IDP test)."
+  },
+  "reading": {
+    "title": "Bringing Back the Wetlands",
+    "subtitle": "Format example · Passage 1",
+    "lead": "The passage weighs the costs and benefits of restoring coastal wetlands.",
+    "wordCount": 291,
+    "paragraphs": [
+      {
+        "label": "[A]",
+        "text": "Coastal wetlands are among the most productive habitats on Earth. They filter water, store carbon and shelter young fish, yet roughly a third of the world's wetlands have disappeared since 1970. Most of the loss came from drainage for farming and from the spread of towns along coastlines."
+      },
+      {
+        "label": "[B]",
+        "text": "Restoration is usually slower than destruction. In a project on the Severn estuary, engineers breached an old sea wall so that tides could flood fields once more. Within four years, reed beds covered sixty hectares, and the number of wading birds counted each winter rose from 300 to over 2,000."
+      },
+      {
+        "label": "[C]",
+        "text": "Critics point to cost. The Severn scheme needed 12 million pounds, much of it for compensating farmers who lost land. Supporters reply that wetlands protect nearby towns from storm surges, which can save more money than the project costs. One study estimated the flood protection alone at 3 million pounds a year."
+      },
+      {
+        "label": "[D]",
+        "text": "Not every site responds well. Where soil has been treated with heavy fertiliser, nutrients wash into the new water and encourage algae. Researchers recommend that managers measure phosphorus levels in the soil before flooding any field. If levels are high, they suggest removing the top layer first."
+      },
+      {
+        "label": "[E]",
+        "text": "Public attitudes also matter. Surveys near three restored sites showed that residents who had walked through the reserve were twice as likely to support further projects. The authors argue that footpaths and bird hides should be built early, rather than added once the plants are established."
+      },
+      {
+        "label": "[F]",
+        "text": "Climate change adds another variable. Rising seas may drown wetlands that cannot build soil quickly enough, yet space inland for them to retreat is often occupied by roads and buildings. Planners who leave a belt of open land behind new sea defences give wetlands a chance to move."
+      }
+    ],
+    "questions": [
+      {
+        "id": 1,
+        "type": "tfng",
+        "questionText": "Wetlands have been lost since 1970.",
+        "options": [
+          "TRUE",
+          "FALSE",
+          "NOT GIVEN"
+        ],
+        "correctAnswer": "TRUE",
+        "evidenceParagraph": "[A]",
+        "evidenceQuote": "roughly a third of the world's wetlands have disappeared since 1970"
+      },
+      {
+        "id": 2,
+        "type": "tfng",
+        "questionText": "The Severn project cost less than 10 million pounds.",
+        "options": [
+          "TRUE",
+          "FALSE",
+          "NOT GIVEN"
+        ],
+        "correctAnswer": "FALSE",
+        "evidenceParagraph": "[C]",
+        "evidenceQuote": "The Severn scheme needed 12 million pounds"
+      },
+      {
+        "id": 3,
+        "type": "tfng",
+        "questionText": "New species of wading bird began breeding on the Severn estuary.",
+        "options": [
+          "TRUE",
+          "FALSE",
+          "NOT GIVEN"
+        ],
+        "correctAnswer": "NOT GIVEN",
+        "evidenceParagraph": "[B]",
+        "evidenceQuote": "the number of wading birds counted each winter rose from 300 to over 2,000"
+      },
+      {
+        "id": 4,
+        "type": "ynng",
+        "questionText": "The authors believe footpaths should be built at an early stage.",
+        "options": [
+          "YES",
+          "NO",
+          "NOT GIVEN"
+        ],
+        "correctAnswer": "YES",
+        "evidenceParagraph": "[E]",
+        "evidenceQuote": "footpaths and bird hides should be built early"
+      },
+      {
+        "id": 5,
+        "type": "ynng",
+        "questionText": "The researchers accept flooding high-phosphorus fields without preparation.",
+        "options": [
+          "YES",
+          "NO",
+          "NOT GIVEN"
+        ],
+        "correctAnswer": "NO",
+        "evidenceParagraph": "[D]",
+        "evidenceQuote": "If levels are high, they suggest removing the top layer first"
+      },
+      {
+        "id": 6,
+        "type": "mcq",
+        "questionText": "What happened after the old sea wall was breached?",
+        "options": [
+          "A - Farmers moved to higher ground",
+          "B - Reed beds spread across sixty hectares",
+          "C - Algae covered the estuary",
+          "D - Visitor numbers fell"
+        ],
+        "correctAnswer": "B - Reed beds spread across sixty hectares",
+        "evidenceParagraph": "[B]",
+        "evidenceQuote": "reed beds covered sixty hectares"
+      },
+      {
+        "id": 7,
+        "type": "multi_mcq",
+        "selectCount": 2,
+        "questionText": "Which TWO problems for restored wetlands are mentioned in paragraphs [D] and [F]?",
+        "options": [
+          "A - Algae growth from nutrients",
+          "B - A shortage of migratory birds",
+          "C - Rising seas drowning wetlands",
+          "D - Loss of footpaths",
+          "E - High land prices"
+        ],
+        "correctAnswer": [
+          "A - Algae growth from nutrients",
+          "C - Rising seas drowning wetlands"
+        ],
+        "evidenceParagraph": "[D]",
+        "evidenceQuote": "nutrients wash into the new water and encourage algae",
+        "extraEvidence": [
+          {
+            "evidenceParagraph": "[F]",
+            "evidenceQuote": "Rising seas may drown wetlands that cannot build soil quickly enough"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "type": "matching_headings",
+        "questionText": "Paragraph [B]",
+        "options": [
+          "i - Counting the cost",
+          "ii - Evidence of recovery",
+          "iii - Public opinion",
+          "iv - Preparing the soil",
+          "v - Planning for rising seas"
+        ],
+        "correctAnswer": "ii - Evidence of recovery",
+        "evidenceParagraph": "[B]",
+        "evidenceQuote": "the number of wading birds counted each winter rose from 300 to over 2,000"
+      },
+      {
+        "id": 9,
+        "type": "matching_headings",
+        "questionText": "Paragraph [E]",
+        "options": [
+          "i - Counting the cost",
+          "ii - Evidence of recovery",
+          "iii - Public opinion",
+          "iv - Preparing the soil",
+          "v - Planning for rising seas"
+        ],
+        "correctAnswer": "iii - Public opinion",
+        "evidenceParagraph": "[E]",
+        "evidenceQuote": "residents who had walked through the reserve were twice as likely to support further projects"
+      },
+      {
+        "id": 10,
+        "type": "matching_info",
+        "questionText": "a reference to money saved by protection from floods",
+        "options": [
+          "[A]",
+          "[B]",
+          "[C]",
+          "[D]",
+          "[E]",
+          "[F]"
+        ],
+        "correctAnswer": "[C]",
+        "evidenceParagraph": "[C]",
+        "evidenceQuote": "wetlands protect nearby towns from storm surges, which can save more money than the project costs"
+      },
+      {
+        "id": 11,
+        "type": "sentence",
+        "word_limit": "NO MORE THAN TWO WORDS",
+        "questionText": "Planners can help wetlands move by leaving a belt of [11] _______ behind sea defences.",
+        "correctAnswer": "open land",
+        "acceptableAnswers": [
+          "open land"
+        ],
+        "evidenceParagraph": "[F]",
+        "evidenceQuote": "Planners who leave a belt of open land behind new sea defences"
+      },
+      {
+        "id": 12,
+        "type": "summary",
+        "word_limit": "ONE WORD ONLY",
+        "groupLabel": "Complete the summary.",
+        "questionText": "Managers should measure [12] _______ levels in the soil before flooding.",
+        "correctAnswer": "phosphorus",
+        "acceptableAnswers": [
+          "phosphorus"
+        ],
+        "evidenceParagraph": "[D]",
+        "evidenceQuote": "managers measure phosphorus levels in the soil"
+      },
+      {
+        "id": 13,
+        "type": "short_answer",
+        "word_limit": "ONE WORD AND/OR A NUMBER",
+        "questionText": "How many wading birds were counted each winter before the project?",
+        "correctAnswer": "300",
+        "acceptableAnswers": [
+          "300",
+          "three hundred"
+        ],
+        "evidenceParagraph": "[B]",
+        "evidenceQuote": "rose from 300 to over 2,000"
+      }
+    ]
+  },
+  "listening": {
+    "sectionTitle": "Section 3: Project Discussion",
+    "trackLabel": "SEC-AUD-REC-993",
+    "description": "Two students plan a field survey.",
+    "audioFile": "test-pkg-99-listening.mp3",
+    "totalDurationSec": 103,
+    "initialSec": 0,
+    "audioScript": "SPEAKER A: So, have you started on the survey yet? I was hoping we could agree the plan today.\nSPEAKER B: Mm, sort of. I'd planned to use twelve hives, but the council says ten is the limit.\nSPEAKER A: Right. And the second site? It's on the roof, isn't it?\nSPEAKER B: No, wait, it's the car park behind the library, not the roof. The roof is closed for repairs.\nSPEAKER A: Oh good. That's much easier to reach. How long will each visit take?\nSPEAKER B: About 45 minutes. We have to measure the nectar flow and then count the bees at the entrance.\nSPEAKER A: And who signs the risk form? Dr Patel usually does that.\nSPEAKER B: She's away, so Professor Okafor will sign it instead. He said Thursday works for him.\nSPEAKER A: Fine. Which of these should we buy first, the veils or the smoker?\nSPEAKER B: The veils. The smoker can wait because we can borrow one from the club.\nSPEAKER A: Great. What about the budget? Is it still 200 pounds?\nSPEAKER B: It was, but they cut it, so we have 180 pounds now. That covers the veils and the gloves.\nSPEAKER A: Then we should map the hive positions on the plan. Where does the first hive go?\nSPEAKER B: Next to the north wall, in the corner by the bike racks.\nSPEAKER A: And the report. When is it due?\nSPEAKER B: Friday the fourth, but I'd like to finish a week earlier.",
+    "voiceAssignments": [
+      {
+        "speaker": "SPEAKER A",
+        "name": "Mia",
+        "gender": "female",
+        "accent": "British",
+        "ttsEngine": "Kokoro-82M",
+        "ttsVoice": "bf_emma"
+      },
+      {
+        "speaker": "SPEAKER B",
+        "name": "Tom",
+        "gender": "male",
+        "accent": "American",
+        "ttsEngine": "Kokoro-82M",
+        "ttsVoice": "am_michael"
+      }
+    ],
+    "provenance": {
+      "scriptAuthor": "ielts-content-generator",
+      "ttsEngine": "Kokoro-82M",
+      "ttsModel": "Kokoro-82M",
+      "license": "Apache-2.0",
+      "generationDate": "2026-12-14"
+    },
+    "participants": [
+      {
+        "name": "Mia",
+        "role": "Student"
+      },
+      {
+        "name": "Tom",
+        "role": "Student"
+      }
+    ],
+    "questions": [
+      {
+        "id": 21,
+        "type": "mcq",
+        "questionText": "How many hives will they use?",
+        "options": [
+          {
+            "key": "A",
+            "label": "Ten"
+          },
+          {
+            "key": "B",
+            "label": "Twelve"
+          },
+          {
+            "key": "C",
+            "label": "Fourteen"
+          }
+        ],
+        "correctAnswer": "A",
+        "transcriptQuote": "the council says ten is the limit",
+        "trapType": "changed_number",
+        "trapExplanation": "Twelve is said first, then the limit of ten replaces it.",
+        "startSec": 9
+      },
+      {
+        "id": 22,
+        "type": "matching",
+        "questionText": "Second site",
+        "options": [
+          {
+            "key": "A",
+            "label": "A - Roof"
+          },
+          {
+            "key": "B",
+            "label": "B - Car park"
+          }
+        ],
+        "correctAnswer": "B",
+        "transcriptQuote": "it's the car park behind the library, not the roof",
+        "trapType": "self_correction",
+        "trapExplanation": "The speaker first agrees with the roof, then corrects to the car park.",
+        "startSec": 21
+      },
+      {
+        "id": 23,
+        "type": "short_answer",
+        "questionText": "How many minutes will each visit take?",
+        "word_limit": "ONE WORD AND/OR A NUMBER",
+        "correctAnswer": "45",
+        "acceptableAnswers": [
+          "45",
+          "forty-five"
+        ],
+        "transcriptQuote": "About 45 minutes",
+        "trapType": "none",
+        "trapExplanation": "The time is stated directly in one sentence.",
+        "startSec": 35
+      },
+      {
+        "id": 24,
+        "type": "sentence",
+        "questionText": "[24] _______ will sign the risk form.",
+        "word_limit": "NO MORE THAN TWO WORDS",
+        "correctAnswer": "Professor Okafor",
+        "acceptableAnswers": [
+          "Professor Okafor"
+        ],
+        "transcriptQuote": "Professor Okafor will sign it instead",
+        "trapType": "negative_then_positive",
+        "trapExplanation": "Dr Patel usually signs, but she is away, so a different person does.",
+        "startSec": 48
+      },
+      {
+        "id": 25,
+        "type": "short_answer",
+        "questionText": "What day suits Professor Okafor?",
+        "word_limit": "ONE WORD ONLY",
+        "correctAnswer": "Thursday",
+        "acceptableAnswers": [
+          "Thursday"
+        ],
+        "transcriptQuote": "He said Thursday works for him",
+        "trapType": "paraphrase",
+        "trapExplanation": "The question says suits, the speaker says works for him.",
+        "startSec": 52
+      },
+      {
+        "id": 26,
+        "type": "flow_chart",
+        "questionText": "Equipment first: [26] _______",
+        "word_limit": "ONE WORD ONLY",
+        "correctAnswer": "veils",
+        "acceptableAnswers": [
+          "veils",
+          "veil"
+        ],
+        "transcriptQuote": "The veils. The smoker can wait",
+        "trapType": "rejected_explanation",
+        "trapExplanation": "Two items are offered and one is postponed.",
+        "startSec": 61
+      },
+      {
+        "id": 27,
+        "type": "note",
+        "questionText": "Budget: [27] _______ pounds",
+        "word_limit": "ONE WORD AND/OR A NUMBER",
+        "correctAnswer": "180",
+        "acceptableAnswers": [
+          "180",
+          "one hundred and eighty"
+        ],
+        "transcriptQuote": "we have 180 pounds now",
+        "trapType": "changed_number",
+        "trapExplanation": "The old budget of 200 pounds is cut to 180.",
+        "startSec": 72
+      },
+      {
+        "id": 28,
+        "type": "multi_mcq",
+        "selectCount": 2,
+        "questionText": "Which TWO items do they plan to buy?",
+        "options": [
+          {
+            "key": "A",
+            "label": "Veils"
+          },
+          {
+            "key": "B",
+            "label": "Smoker"
+          },
+          {
+            "key": "C",
+            "label": "Gloves"
+          },
+          {
+            "key": "D",
+            "label": "Bait"
+          }
+        ],
+        "correctAnswer": [
+          "A",
+          "C"
+        ],
+        "transcriptQuote": "That covers the veils and the gloves",
+        "trapType": "exclusion",
+        "trapExplanation": "The smoker is mentioned but they will borrow one instead of buying it.",
+        "startSec": 77
+      },
+      {
+        "id": 29,
+        "type": "map_label",
+        "questionText": "Where does the first hive go?",
+        "options": [
+          {
+            "key": "A",
+            "label": "North wall"
+          },
+          {
+            "key": "B",
+            "label": "Library steps"
+          },
+          {
+            "key": "C",
+            "label": "Entrance gate"
+          }
+        ],
+        "correctAnswer": "A",
+        "imageFile": "map-27.png",
+        "transcriptQuote": "Next to the north wall, in the corner by the bike racks",
+        "trapType": "spatial_language",
+        "trapExplanation": "The position is given with a wall and a landmark, not a letter.",
+        "startSec": 87
+      },
+      {
+        "id": 30,
+        "type": "table",
+        "questionText": "Report due: Friday the [30] _______",
+        "word_limit": "ONE WORD AND/OR A NUMBER",
+        "correctAnswer": "fourth",
+        "acceptableAnswers": [
+          "fourth",
+          "4th",
+          "4",
+          "four"
+        ],
+        "transcriptQuote": "Friday the fourth",
+        "trapType": "delayed_difficulty",
+        "trapExplanation": "An earlier finish is mentioned, but the due date is the fourth.",
+        "startSec": 96
+      }
+    ]
+  },
+  "writing": {
+    "module": "Academic Module Writing Task 1 and Task 2",
+    "task1Prompt": "The graph below shows the area of restored wetland in three regions between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "task1DataSummary": {
+      "title": "Area of restored wetland by region, 2000 to 2020 (hectares)",
+      "chartType": "line",
+      "headers": [
+        "Year",
+        "North",
+        "South",
+        "East"
+      ],
+      "rows": [
+        [
+          "2000",
+          40,
+          25,
+          10
+        ],
+        [
+          "2005",
+          55,
+          30,
+          18
+        ],
+        [
+          "2010",
+          90,
+          42,
+          35
+        ],
+        [
+          "2015",
+          130,
+          60,
+          52
+        ],
+        [
+          "2020",
+          180,
+          75,
+          98
+        ]
+      ]
+    },
+    "task1ImageInstructions": "",
+    "task2Prompt": "Some people believe governments should spend public money restoring natural habitats. Others think the money should go to services such as health and education. Discuss both views and give your own opinion.",
+    "followUp": "Give reasons for your answer and include relevant examples from your own knowledge or experience.",
+    "targetWords": 250,
+    "descriptors": [
+      {
+        "title": "Task Response",
+        "note": "Covers both views and takes a clear position."
+      },
+      {
+        "title": "Coherence & Cohesion",
+        "note": "One main idea per paragraph, with varied linking."
+      },
+      {
+        "title": "Lexical Resource",
+        "note": "Environment and public spending vocabulary."
+      },
+      {
+        "title": "Grammatical Range",
+        "note": "Concessive clauses and accurate conditionals."
+      }
+    ],
+    "suggestedCollocations": [
+      "public spending",
+      "natural habitats",
+      "biodiversity loss",
+      "long-term benefits",
+      "allocate resources"
+    ]
+  },
+  "speaking": {
+    "partTitle": "Part 2 Individual Long Turn: A green place",
+    "part1Topics": [
+      "Do you live in a house or a flat?",
+      "What do you like most about your neighbourhood?",
+      "Is there much green space near your home?",
+      "Would you like to have a garden one day?"
+    ],
+    "part2CueCard": {
+      "topic": "Describe a green place you like to visit.",
+      "bullets": [
+        "where it is",
+        "how often you go there",
+        "what you do there"
+      ],
+      "roundingOff": [
+        "Do many people go there?"
+      ]
+    },
+    "part3Questions": [
+      "Why do cities need parks?",
+      "Should councils spend more on green space?",
+      "How might cities change in the future?"
+    ],
+    "benchmark": "Band 8.0+ Practice Benchmark (fluent, precise, flexible)",
+    "sampleTranscript": "I'd like to talk about a botanical garden near my university, which I probably visit once or twice a month. It sits on a hill above the river, so you get a lovely view of the city when you reach the top. What I enjoy most is how quiet it is. During the week there are hardly any tourists, so I can sit on a bench with a book for hours. I first went there with a friend who studies biology, and she showed me how the greenhouses are arranged by climate. That really changed how I look at plants, because now I notice small details, like the shape of a leaf or the way a tree has adapted to dry weather. Lately I've started going in the early morning, when the air is cooler and the staff are watering the flower beds. It's the one place where I feel I can switch off from my studies, and I always leave with a clearer head.",
+    "detectedCollocations": [
+      {
+        "text": "botanical garden",
+        "tier": "B2"
+      },
+      {
+        "text": "switch off",
+        "tier": "C1"
+      }
+    ]
+  }
+}
